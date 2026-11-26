@@ -1,0 +1,13 @@
+flowchart TB
+  S["ex:ScholarshipStudent"] -->|"owl:equivalentClass"| C["_:c"]
+  C -->|"owl:intersectionOf"| L["_:lista"]
+  L -->|"rdf:first"| ST["ex:Student"]
+  L -->|"rdf:rest"| F["_:cola"]
+  F -->|"rdf:first"| R["_:r"]
+  F -->|"rdf:rest"| N["rdf:nil"]
+  R -->|"rdf:type"| O["owl:Restriction"]
+  R -->|"owl:onProperty"| P["ex:hasScholarship"]
+  R -->|"owl:someValuesFrom"| B["ex:Scholarship"]
+  A["ex:ana"] -->|"rdf:type"| ST
+  A -->|"ex:hasScholarship"| K["ex:beca"]
+  K -->|"rdf:type"| B

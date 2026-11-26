@@ -1,0 +1,4 @@
+flowchart LR
+  S["ex:student"] -->|"rdf:type"| C["ex:ScholarshipStudent"]
+  S -->|"ex:supervisedBy"| T["ex:teacher"]
+  T -. "ex:mentorsScholarshipStudent" .-> S

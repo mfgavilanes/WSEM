@@ -1,0 +1,9 @@
+flowchart LR
+  N0["ex:GraduateStudent"]
+  N1["ex:Student"]
+  N2["ex:Teacher"]
+  N3["ex:ana"]
+  N0 -->|"rdfs:subClassOf"| N1
+  N1 -->|"owl:disjointWith"| N2
+  N3 -->|"rdf:type"| N0
+  N3 -->|"rdf:type"| N2

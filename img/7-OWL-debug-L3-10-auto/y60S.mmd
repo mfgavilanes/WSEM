@@ -1,0 +1,5 @@
+flowchart LR
+  P["ex:tutor"] -->|"rdf:type"| F["owl:FunctionalProperty"]
+  A["ex:ana"] -->|"ex:tutor"| L["ex:luis"]
+  A -->|"ex:tutor"| M["ex:marta"]
+  L -->|"owl:differentFrom"| M

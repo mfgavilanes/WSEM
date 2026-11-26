@@ -1,0 +1,7 @@
+flowchart LR
+  N0["ex:supervises"]
+  N1["ex:supervisedBy"]
+  N2["ex:luis"]
+  N3["ex:ana"]
+  N0 -->|"owl:inverseOf"| N1
+  N2 -->|"ex:supervisedBy"| N3

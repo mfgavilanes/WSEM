@@ -1,0 +1,9 @@
+flowchart LR
+  N0["ex:supervisedBy"]
+  N1["ex:supervises"]
+  N2["ex:Student"]
+  N3["ex:ana"]
+  N4["ex:luis"]
+  N0 -->|"owl:inverseOf"| N1
+  N1 -->|"rdfs:range"| N2
+  N3 -->|"ex:supervisedBy"| N4

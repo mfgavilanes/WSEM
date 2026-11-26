@@ -1,0 +1,16 @@
+flowchart LR
+  N0["ex:ScholarshipStudent"]
+  N1["_:r"]
+  N2["owl:Restriction"]
+  N3["ex:hasScholarship"]
+  N4["ex:Scholarship"]
+  N5["ex:ana"]
+  N6["ex:b1"]
+  N7["ex:luis"]
+  N0 -->|"owl:equivalentClass"| N1
+  N1 -->|"rdf:type"| N2
+  N1 -->|"owl:onProperty"| N3
+  N1 -->|"owl:someValuesFrom"| N4
+  N5 -->|"ex:hasScholarship"| N6
+  N6 -->|"rdf:type"| N4
+  N5 -->|"ex:supervisedBy"| N7

@@ -1,0 +1,12 @@
+flowchart LR
+  N0["ex:WebStudent"]
+  N1["_:r"]
+  N2["owl:Restriction"]
+  N3["ex:enrolledIn"]
+  N4["ex:c03"]
+  N5["ex:ana"]
+  N0 -->|"owl:equivalentClass"| N1
+  N1 -->|"rdf:type"| N2
+  N1 -->|"owl:onProperty"| N3
+  N1 -->|"owl:hasValue"| N4
+  N5 -->|"ex:enrolledIn"| N4

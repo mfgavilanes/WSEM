@@ -1,0 +1,6 @@
+digraph G {
+rankdir=LR; bgcolor="transparent"; graph [pad="0.3",nodesep="0.5",ranksep="0.8"]; node [shape=box,style="rounded",fontname="Arial"]; edge [fontname="Arial",fontsize=11];
+"ex:supervisedBy" -> "ex:supervises" [label="owl:inverseOf"];
+"ex:supervises" -> "ex:Student" [label="rdfs:range"];
+"ex:ana" -> "ex:luis" [label="ex:supervisedBy"];
+}

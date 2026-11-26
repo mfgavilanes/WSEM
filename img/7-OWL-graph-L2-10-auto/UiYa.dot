@@ -1,0 +1,8 @@
+digraph G {
+rankdir=LR; bgcolor="transparent"; graph [pad="0.3",nodesep="0.5",ranksep="0.8"]; node [shape=box,style="rounded",fontname="Arial"]; edge [fontname="Arial",fontsize=11];
+"ex:WebStudent" -> "_:r" [label="owl:equivalentClass"];
+"_:r" -> "owl:Restriction" [label="rdf:type"];
+"_:r" -> "ex:enrolledIn" [label="owl:onProperty"];
+"_:r" -> "ex:c03" [label="owl:hasValue"];
+"ex:ana" -> "ex:c03" [label="ex:enrolledIn"];
+}

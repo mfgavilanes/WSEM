@@ -1,0 +1,6 @@
+digraph G {
+rankdir=LR; bgcolor="transparent"; graph [pad="0.3",nodesep="0.5",ranksep="0.8"]; node [shape=box,style="rounded",fontname="Arial"]; edge [fontname="Arial",fontsize=11];
+"_:restriccion" -> "owl:Restriction" [label="rdf:type"];
+"_:restriccion" -> "ex:hasScholarship" [label="?",style=dashed];
+"_:restriccion" -> "ex:Scholarship" [label="owl:someValuesFrom"];
+}

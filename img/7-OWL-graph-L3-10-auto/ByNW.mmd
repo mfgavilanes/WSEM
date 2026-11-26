@@ -1,0 +1,11 @@
+flowchart LR
+  N0["ex:prerequisite"]
+  N1["owl:TransitiveProperty"]
+  N2["ex:requiredFor"]
+  N3["ex:c03"]
+  N4["ex:c02"]
+  N5["ex:c01"]
+  N0 -->|"rdf:type"| N1
+  N0 -->|"owl:inverseOf"| N2
+  N3 -->|"ex:prerequisite"| N4
+  N4 -->|"ex:prerequisite"| N5

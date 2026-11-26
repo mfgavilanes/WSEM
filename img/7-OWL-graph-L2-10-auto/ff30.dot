@@ -1,0 +1,9 @@
+digraph G {
+rankdir=LR; bgcolor="transparent"; graph [pad="0.3",nodesep="0.5",ranksep="0.8"]; node [shape=box,style="rounded",fontname="Arial"]; edge [fontname="Arial",fontsize=11];
+"ex:ScholarshipStudent" -> "_:r" [label="owl:equivalentClass"];
+"_:r" -> "owl:Restriction" [label="rdf:type"];
+"_:r" -> "ex:hasScholarship" [label="owl:onProperty"];
+"_:r" -> "ex:Scholarship" [label="owl:someValuesFrom"];
+"ex:ana" -> "ex:b1" [label="ex:hasScholarship"];
+"ex:b1" -> "ex:Scholarship" [label="rdf:type"];
+}

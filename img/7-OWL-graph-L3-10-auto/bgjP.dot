@@ -1,0 +1,12 @@
+digraph G {
+rankdir=LR; bgcolor="transparent"; graph [pad="0.3",nodesep="0.5",ranksep="0.8"]; node [shape=box,style="rounded",fontname="Arial"]; edge [fontname="Arial",fontsize=11];
+"ex:ReviewProfile" -> "_:c" [label="owl:equivalentClass"];
+"_:c" -> "_:l1" [label="owl:intersectionOf"];
+"_:l1" -> "ex:Student" [label="rdf:first"];
+"_:l1" -> "_:l2" [label="rdf:rest"];
+"_:l2" -> "_:r" [label="rdf:first"];
+"_:l2" -> "rdf:nil" [label="rdf:rest"];
+"_:r" -> "owl:Restriction" [label="rdf:type"];
+"_:r" -> "ex:usesResource" [label="owl:onProperty"];
+"_:r" -> "ex:CuratedResource" [label="owl:allValuesFrom"];
+}

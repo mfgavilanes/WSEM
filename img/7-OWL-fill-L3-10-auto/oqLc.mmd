@@ -1,0 +1,4 @@
+flowchart LR
+  A["ex:supervises"] -. "?" .-> B["ex:supervisedBy"]
+  S["ex:student"] -->|"ex:supervisedBy"| T["ex:teacher"]
+  T -. "ex:supervises" .-> S

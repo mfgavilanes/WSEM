@@ -1,0 +1,4 @@
+flowchart LR
+  R["_:restriccion"] -->|"rdf:type"| T["owl:Restriction"]
+  R -. "?" .-> P["ex:hasScholarship"]
+  R -->|"owl:someValuesFrom"| C["ex:Scholarship"]

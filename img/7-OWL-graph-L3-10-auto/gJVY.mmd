@@ -1,0 +1,22 @@
+flowchart LR
+  N0["ex:WebStudent"]
+  N1["_:c"]
+  N2["_:l1"]
+  N3["ex:Student"]
+  N4["_:l2"]
+  N5["_:r"]
+  N6["rdf:nil"]
+  N7["owl:Restriction"]
+  N8["ex:enrolledIn"]
+  N9["ex:c03"]
+  N10["ex:ana"]
+  N0 -->|"owl:equivalentClass"| N1
+  N1 -->|"owl:intersectionOf"| N2
+  N2 -->|"rdf:first"| N3
+  N2 -->|"rdf:rest"| N4
+  N4 -->|"rdf:first"| N5
+  N4 -->|"rdf:rest"| N6
+  N5 -->|"rdf:type"| N7
+  N5 -->|"owl:onProperty"| N8
+  N5 -->|"owl:hasValue"| N9
+  N10 -->|"rdf:type"| N0

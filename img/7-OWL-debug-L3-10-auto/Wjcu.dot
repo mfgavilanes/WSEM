@@ -1,0 +1,7 @@
+digraph G {
+rankdir=LR; bgcolor="transparent"; graph [pad="0.3",nodesep="0.5",ranksep="0.8"]; node [shape=box,style="rounded",fontname="Arial"]; edge [fontname="Arial",fontsize=11];
+"ex:prerequisite" -> "owl:TransitiveProperty" [label="rdf:type"];
+"ex:prerequisite" -> "ex:requiresFor" [label="owl:inverseOf"];
+"ex:c03" -> "ex:c02" [label="ex:prerequisite"];
+"ex:c02" -> "ex:c01" [label="ex:prerequisite"];
+}

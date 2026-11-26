@@ -1,0 +1,14 @@
+flowchart LR
+  N0["ex:AcademicProfile"]
+  N1["_:r"]
+  N2["owl:Restriction"]
+  N3["ex:usesResource"]
+  N4["ex:CuratedResource"]
+  N5["ex:ana"]
+  N6["ex:r"]
+  N0 -->|"rdfs:subClassOf"| N1
+  N1 -->|"rdf:type"| N2
+  N1 -->|"owl:onProperty"| N3
+  N1 -->|"owl:allValuesFrom"| N4
+  N5 -->|"rdf:type"| N0
+  N5 -->|"ex:usesResource"| N6

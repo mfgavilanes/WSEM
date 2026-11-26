@@ -1,0 +1,15 @@
+digraph G {
+rankdir=LR; bgcolor="transparent"; graph [pad="0.3", nodesep="0.5", ranksep="0.8"]; node [shape=box, style="rounded", fontname="Arial"]; edge [fontname="Arial", fontsize=11];
+"ex:ScholarshipStudent" -> "_:c" [label="owl:equivalentClass"];
+"_:c" -> "_:lista" [label="owl:intersectionOf"];
+"_:lista" -> "ex:Student" [label="rdf:first"];
+"_:lista" -> "_:cola" [label="rdf:rest"];
+"_:cola" -> "_:r" [label="rdf:first"];
+"_:cola" -> "rdf:nil" [label="rdf:rest"];
+"_:r" -> "owl:Restriction" [label="rdf:type"];
+"_:r" -> "ex:hasScholarship" [label="owl:onProperty"];
+"_:r" -> "ex:Scholarship" [label="owl:someValuesFrom"];
+"ex:ana" -> "ex:Student" [label="rdf:type"];
+"ex:ana" -> "ex:beca" [label="ex:hasScholarship"];
+"ex:beca" -> "ex:Scholarship" [label="rdf:type"];
+}

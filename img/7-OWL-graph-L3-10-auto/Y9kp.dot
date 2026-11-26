@@ -1,0 +1,7 @@
+digraph G {
+rankdir=LR; bgcolor="transparent"; graph [pad="0.3",nodesep="0.5",ranksep="0.8"]; node [shape=box,style="rounded",fontname="Arial"]; edge [fontname="Arial",fontsize=11];
+"ex:GraduateStudent" -> "ex:Student" [label="rdfs:subClassOf"];
+"ex:Student" -> "ex:Teacher" [label="owl:disjointWith"];
+"ex:ana" -> "ex:GraduateStudent" [label="rdf:type"];
+"ex:ana" -> "ex:Teacher" [label="rdf:type"];
+}
