@@ -1,0 +1,4 @@
+flowchart LR
+  T["ex:temaRDF"] -->|"ex:trataTema (error)"| W["wd:Q54872"]
+  P["ex:trataTema"] -->|rdfs:domain| C["ex:Seminario"]
+  T -. "rdf:type inferida" .-> C

@@ -1,0 +1,8 @@
+digraph G {
+  graph [rankdir=LR,bgcolor="transparent",pad="0.25",nodesep="0.6",fontname="Arial"];
+  node [shape=box,style="rounded,filled",color="#36536B",fillcolor="#F3F7FA",fontname="Arial",fontsize=18,margin="0.16,0.10"];
+  edge [color="#436175",fontname="Arial",fontsize=16,penwidth=1.6];
+  tema [label="ex:temaRDF"];
+  wd [label="wd:Q54872\n(entidad externa)",fillcolor="#EAF4FF"];
+  tema -> wd [label="owl:sameAs"];
+}

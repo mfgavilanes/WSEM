@@ -1,0 +1,11 @@
+digraph G {
+  graph [rankdir=TB,bgcolor="transparent",pad="0.25",fontname="Arial"];
+  node [shape=box,style="rounded,filled",color="#36536B",fillcolor="#F3F7FA",fontname="Arial",fontsize=17,margin="0.16,0.10"];
+  edge [color="#436175",fontname="Arial",fontsize=15,penwidth=1.5];
+  subgraph cluster_cat { label="Catálogo recargado"; color="#6F9D7E"; style="rounded,filled"; fillcolor="#F4FBF6"; fontname="Arial"; fontsize=17;
+    tema [label="ex:temaRDF"]; wd [label="wd:Q54872",fillcolor="#EAF4FF"]; tema -> wd [label="owl:sameAs"];
+  }
+  subgraph cluster_lost { label="Vista materializada tras reinicio"; color="#B84536"; style="rounded,dashed,filled"; fillcolor="#FFF4F2"; fontname="Arial"; fontsize=17;
+    gone [label="ex:grafo/wikidata\n(ausente)",fillcolor="#FFF4F2",color="#B84536"];
+  }
+}

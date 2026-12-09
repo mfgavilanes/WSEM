@@ -1,0 +1,12 @@
+digraph G {
+  graph [rankdir=LR,bgcolor="transparent",pad="0.25",nodesep="0.55",fontname="Arial"];
+  node [shape=box,style="rounded,filled",color="#36536B",fillcolor="#F3F7FA",fontname="Arial",fontsize=17,margin="0.16,0.10"];
+  edge [color="#436175",fontname="Arial",fontsize=15,penwidth=1.5];
+  tema [label="ex:temaRDF",fillcolor="#FFF4F2",color="#B84536"];
+  wd [label="wd:Q54872",fillcolor="#EAF4FF"];
+  prop [label="ex:trataTema"];
+  clase [label="ex:Seminario",fillcolor="#FFF4F2",color="#B84536"];
+  tema -> wd [label="ex:trataTema\n(dato erróneo)",color="#B84536",fontcolor="#B84536"];
+  prop -> clase [label="rdfs:domain"];
+  tema -> clase [label="rdf:type\n(inferida)",style=dashed,color="#B84536",fontcolor="#B84536"];
+}

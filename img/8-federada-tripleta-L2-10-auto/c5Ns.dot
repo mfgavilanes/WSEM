@@ -1,0 +1,11 @@
+digraph G {
+  graph [rankdir=TB,bgcolor="transparent",pad="0.25",fontname="Arial"];
+  node [shape=box,style="rounded,filled",color="#36536B",fillcolor="#F3F7FA",fontname="Arial",fontsize=17,margin="0.16,0.10"];
+  edge [color="#436175",fontname="Arial",fontsize=14,penwidth=1.4];
+  subgraph cluster_local { label="Grafo por defecto: catálogo"; color="#8DA4B4"; style="rounded,filled"; fillcolor="#F7FAFC"; fontname="Arial"; fontsize=17;
+    tema [label="ex:temaRDF"]; wdlocal [label="wd:Q54872",fillcolor="#EAF4FF"]; tema -> wdlocal [label="owl:sameAs"];
+  }
+  subgraph cluster_snap { label="Grafo nombrado: ex:grafo/wikidata"; color="#6F9D7E"; style="rounded,filled"; fillcolor="#F4FBF6"; fontname="Arial"; fontsize=17;
+    wd [label="wd:Q54872",fillcolor="#EAF4FF"]; label [label="\"RDF\"@es",shape=ellipse,fillcolor="#FFFBEA"]; wd -> label [label="rdfs:label"];
+  }
+}

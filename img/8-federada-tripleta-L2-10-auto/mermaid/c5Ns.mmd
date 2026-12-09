@@ -1,0 +1,7 @@
+flowchart TB
+  subgraph Default["Grafo por defecto"]
+    T["ex:temaRDF"] -->|owl:sameAs| W1["wd:Q54872"]
+  end
+  subgraph Snapshot["ex:grafo/wikidata"]
+    W2["wd:Q54872"] -->|rdfs:label| L["RDF@es"]
+  end

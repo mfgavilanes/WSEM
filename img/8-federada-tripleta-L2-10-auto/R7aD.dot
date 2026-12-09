@@ -1,0 +1,10 @@
+digraph G {
+  graph [rankdir=LR,bgcolor="transparent",pad="0.25",nodesep="0.6",fontname="Arial"];
+  node [shape=box,style="rounded,filled",color="#36536B",fillcolor="#F3F7FA",fontname="Arial",fontsize=17,margin="0.16,0.10"];
+  edge [color="#436175",fontname="Arial",fontsize=15,penwidth=1.5];
+  tema [label="ex:temaRDF"];
+  wd [label="wd:Q54872",fillcolor="#EAF4FF"];
+  text [label="\"RDF\"@es",shape=ellipse,fillcolor="#FFFBEA"];
+  tema -> wd [label="owl:sameAs"];
+  wd -> text [label="rdfs:label"];
+}

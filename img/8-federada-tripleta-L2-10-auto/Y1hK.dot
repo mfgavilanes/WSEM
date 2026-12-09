@@ -1,0 +1,12 @@
+digraph G {
+  graph [rankdir=LR,bgcolor="transparent",pad="0.25",nodesep="0.65",fontname="Arial"];
+  node [shape=box,style="rounded,filled",color="#36536B",fillcolor="#F3F7FA",fontname="Arial",fontsize=16,margin="0.16,0.10"];
+  edge [color="#436175",fontname="Arial",fontsize=15,penwidth=1.5];
+  act [label="actividad/\nrecuperacion-1",fillcolor="#F4FBF6",color="#32734D"];
+  activity [label="prov:Activity",fillcolor="#F4FBF6",color="#32734D"];
+  endpoint [label="https://query.wikidata.org/\nsparql",fillcolor="#EAF4FF"];
+  instant [label="fecha y hora",shape=ellipse,fillcolor="#FFFBEA"];
+  act -> activity [label="rdf:type"];
+  act -> endpoint [label="prov:used"];
+  act -> instant [label="prov:endedAtTime"];
+}

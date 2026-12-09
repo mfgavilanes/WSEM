@@ -1,0 +1,9 @@
+digraph G {
+  graph [rankdir=LR,bgcolor="transparent",pad="0.25",nodesep="0.55",fontname="Arial"];
+  node [shape=box,style="rounded,filled",color="#36536B",fillcolor="#F3F7FA",fontname="Arial",fontsize=15,margin="0.14,0.08"];
+  edge [color="#436175",fontname="Arial",fontsize=13,penwidth=1.4];
+  sem [label="ex:seminarioRDF"]; tema [label="ex:temaRDF"]; wd [label="wd:Q54872",fillcolor="#EAF4FF"]; tipo [label="ex:SeminarioEnlazado",fillcolor="#EAF8EF",color="#32734D"]; lit [label="\"RDF\"@es",shape=ellipse,fillcolor="#FFFBEA"];
+  sem -> tema [label="ex:trataTema"]; tema -> wd [label="owl:sameAs"];
+  sem -> tipo [label="rdf:type\n(inferida)",style=dashed,color="#32734D",fontcolor="#32734D"];
+  wd -> lit [label="rdfs:label\n(materializada)",color="#A07019",fontcolor="#A07019"];
+}

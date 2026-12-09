@@ -1,0 +1,10 @@
+digraph G {
+  graph [rankdir=LR,bgcolor="transparent",pad="0.25",nodesep="0.6",fontname="Arial"];
+  node [shape=box,style="rounded,filled",color="#36536B",fillcolor="#F3F7FA",fontname="Arial",fontsize=16,margin="0.16,0.10"];
+  edge [color="#436175",fontname="Arial",fontsize=15,penwidth=1.5];
+  wd [label="wd:Q54872",fillcolor="#EAF4FF"];
+  text [label="\"RDF\"@es",shape=ellipse,fillcolor="#FFFBEA"];
+  endpoint [label="https://query.wikidata.org/\nsparql",fillcolor="#EAF4FF"];
+  wd -> text [label="rdfs:label"];
+  wd -> endpoint [label="dcterms:source",color="#32734D",fontcolor="#32734D"];
+}

@@ -1,0 +1,11 @@
+digraph G {
+  graph [rankdir=LR,bgcolor="transparent",pad="0.25",nodesep="0.55",ranksep="0.55",fontname="Arial"];
+  node [shape=box,style="rounded,filled",color="#36536B",fillcolor="#F3F7FA",fontname="Arial",fontsize=15,margin="0.14,0.08"];
+  edge [color="#436175",fontname="Arial",fontsize=13,penwidth=1.4];
+  s1 [label="ex:seminarioRDF"]; t1 [label="ex:temaRDF"]; q1 [label="wd:Q54872",fillcolor="#EAF4FF"];
+  s2 [label="ex:seminarioSPARQL"]; t2 [label="ex:temaSPARQL"]; q2 [label="wd:Q54871",fillcolor="#EAF4FF"];
+  s3 [label="ex:seminarioLocal"]; t3 [label="ex:temaLocal"];
+  s1 -> t1 [label="trataTema"]; t1 -> q1 [label="owl:sameAs"];
+  s2 -> t2 [label="trataTema"]; t2 -> q2 [label="owl:sameAs"];
+  s3 -> t3 [label="trataTema"];
+}

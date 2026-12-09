@@ -1,0 +1,4 @@
+flowchart LR
+  S["ex:seminarioRDF"] -->|ex:trataTema| T["ex:temaRDF"]
+  T -->|owl:sameAs| W["wd:Q54872"]
+  S -. "rdf:type inferida" .-> C["ex:SeminarioEnlazado"]
