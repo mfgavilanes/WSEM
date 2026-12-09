@@ -1,0 +1,7 @@
+flowchart LR
+  subgraph CAT["Catálogo recargado"]
+    S["ex:seminarioRDF"] -->|"ex:trataTema"| T["ex:temaRDF"] -->|"owl:sameAs"| W["wd:Q54872"]
+  end
+  subgraph SNAP["Snapshot tras reinicio"]
+    E(("grafo ausente"))
+  end

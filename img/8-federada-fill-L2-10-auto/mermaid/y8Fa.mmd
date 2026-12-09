@@ -1,0 +1,5 @@
+flowchart LR
+  subgraph SNAP["ex:grafo/wikidata"]
+    W["wd:Q54872"] -->|"rdfs:label"| L(("RDF @es"))
+    W -->|"dcterms:source"| E["query.wikidata.org"]
+  end

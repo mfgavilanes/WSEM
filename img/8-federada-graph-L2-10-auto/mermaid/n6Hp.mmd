@@ -1,0 +1,7 @@
+flowchart LR
+  subgraph CAT["Catálogo persistido"]
+    T["ex:temaRDF"] -->|"owl:sameAs"| W["wd:Q54872"]
+  end
+  subgraph SNAP["Snapshot tras reinicio"]
+    E(("grafo ausente"))
+  end

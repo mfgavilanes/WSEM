@@ -1,0 +1,7 @@
+flowchart LR
+  subgraph LIVE["Respuesta en vivo"]
+    W1["wd:Q54872"] -->|"rdfs:label"| L1(("RDF actual @es"))
+  end
+  subgraph SNAP["Snapshot de respaldo"]
+    W2["wd:Q54872"] -->|"rdfs:label"| L2(("RDF guardado @es"))
+  end

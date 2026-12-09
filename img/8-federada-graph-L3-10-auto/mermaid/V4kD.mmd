@@ -1,0 +1,4 @@
+flowchart LR
+  S1["seminarioRDF"] -->|"trataTema"| T1["temaRDF"] -->|"sameAs"| W1["wd:Q54872"] -->|"label snapshot"| L1(("etiqueta"))
+  S2["seminarioSPARQL"] -->|"trataTema"| T2["temaSPARQL"] -->|"sameAs"| W2["wd:Q54871"] -->|"label snapshot"| L2(("etiqueta"))
+  S3["seminarioDatos"] -->|"trataTema"| T3["temaLinkedData"] -->|"sameAs"| W3["wd:Q515701"]

@@ -1,0 +1,1 @@
+digraph G { graph [rankdir=LR,bgcolor="transparent",pad="0.25",fontname="Arial"]; node [shape=box,style="rounded,filled",color="#36536B",fillcolor="#F3F7FA",fontname="Arial",fontsize=17]; edge [color="#36536B",fontname="Arial",fontsize=15]; t [label="ex:temaRDF"]; w [label="wd:Q54872",fillcolor="#EAF4FF"]; t -> w [label="owl:sameAs"]; }

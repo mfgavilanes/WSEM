@@ -1,0 +1,5 @@
+flowchart LR
+  S["ex:seminarioRDF"] -->|"ex:trataTema"| T["ex:temaRDF"] -->|"owl:sameAs"| W["wd:Q54872"]
+  S -->|"rdf:type inferido"| C["ex:SeminarioEnlazado"]
+  W -->|"rdfs:label"| L(("RDF @es"))
+  W -->|"dcterms:source"| E["query.wikidata.org"]
