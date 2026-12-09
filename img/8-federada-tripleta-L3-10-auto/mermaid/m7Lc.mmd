@@ -1,0 +1,4 @@
+flowchart TB
+  S["seminarioRDF"] -->|trataTema| T["temaRDF"] -->|owl:sameAs| Q["wd:Q54872"]
+  Q -->|dcterms:source| E["endpoint Wikidata"]
+  A["actividad recuperación"] -->|prov:used| E

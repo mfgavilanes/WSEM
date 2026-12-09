@@ -1,0 +1,10 @@
+digraph G {
+  graph [rankdir=LR,bgcolor="transparent",pad="0.22",nodesep="0.5",fontname="Arial"];
+  node [shape=box,style="rounded,filled",color="#36536B",fillcolor="#F3F7FA",fontname="Arial",fontsize=16,margin="0.14,0.08"];
+  edge [color="#436175",fontname="Arial",fontsize=13,penwidth=1.4];
+  tim [label="ex:timbl\n(ex:Ponente)"]; q [label="wd:Q80",fillcolor="#EAF4FF"]; c [label="ex:TemaEnlazado",fillcolor="#EAF8EF",color="#32734D"];
+  tim -> q [label="owl:sameAs"];
+  tim -> c [label="rdf:type inferida\n(restricción amplia)",style=dashed,color="#32734D",fontcolor="#32734D"];
+  ax [label="TemaEnlazado ≡\n(sameAs some owl:Thing)",fillcolor="#FFFBEA"];
+  ax -> c [style=dotted,arrowhead=none];
+}

@@ -1,0 +1,10 @@
+digraph G {
+  graph [rankdir=LR,bgcolor="transparent",pad="0.22",nodesep="0.65",fontname="Arial"];
+  node [shape=box,style="rounded,filled",color="#36536B",fillcolor="#F3F7FA",fontname="Arial",fontsize=15,margin="0.14,0.08"];
+  edge [color="#436175",fontname="Arial",fontsize=13,penwidth=1.4];
+  old [label="Snapshot anterior\nwd:Q54872 → etiqueta, fuente",fillcolor="#FFF4F2",color="#B84536"];
+  put [label="conn.put(\nex:grafo/wikidata,\nnuevoSnapshot)",fillcolor="#FFFBEA"];
+  fresh [label="Snapshot nuevo\nwd:Q54871 → etiqueta, fuente",fillcolor="#EAF8EF",color="#32734D"];
+  old -> put [label="se reemplaza",color="#B84536",fontcolor="#B84536"];
+  put -> fresh [label="contenido final"];
+}

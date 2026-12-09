@@ -1,0 +1,11 @@
+digraph G {
+  graph [rankdir=TB,bgcolor="transparent",pad="0.22",fontname="Arial"];
+  node [shape=box,style="rounded,filled",color="#36536B",fillcolor="#F3F7FA",fontname="Arial",fontsize=16,margin="0.14,0.08"];
+  edge [color="#436175",fontname="Arial",fontsize=13,penwidth=1.4];
+  subgraph cluster_default {label="Grafo por defecto"; color="#8DA4B4"; style="rounded,filled"; fillcolor="#F7FAFC"; fontname="Arial"; fontsize=16;
+    t [label="ex:temaRDF"]; q [label="wd:Q54872",fillcolor="#EAF4FF"]; t -> q [label="owl:sameAs"];
+  }
+  subgraph cluster_named {label="GRAPH ex:grafo/wikidata"; color="#B84536"; style="rounded,dashed,filled"; fillcolor="#FFF4F2"; fontname="Arial"; fontsize=16;
+    empty [label="snapshot vacío",fillcolor="#FFF4F2",color="#B84536"];
+  }
+}

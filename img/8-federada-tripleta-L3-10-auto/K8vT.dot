@@ -1,0 +1,14 @@
+digraph G {
+  graph [rankdir=TB,bgcolor="transparent",pad="0.22",fontname="Arial"];
+  node [shape=box,style="rounded,filled",color="#36536B",fillcolor="#F3F7FA",fontname="Arial",fontsize=16,margin="0.14,0.08"];
+  edge [color="#436175",fontname="Arial",fontsize=13,penwidth=1.4];
+  subgraph cluster_local {label="Grafo por defecto"; color="#8DA4B4"; style="rounded,filled"; fillcolor="#F7FAFC"; fontname="Arial"; fontsize=16;
+    t [label="ex:temaRDF"]; q1 [label="wd:Q54872",fillcolor="#EAF4FF"]; t -> q1 [label="owl:sameAs"];
+  }
+  subgraph cluster_snap {label="ex:grafo/wikidata"; color="#6F9D7E"; style="rounded,filled"; fillcolor="#F4FBF6"; fontname="Arial"; fontsize=16;
+    q2 [label="wd:Q54872",fillcolor="#EAF4FF"]; l [label="\"Resource Description\nFramework\"@es",shape=ellipse,fillcolor="#FFFBEA"]; q2 -> l [label="rdfs:label"];
+  }
+  inf [label="Modelo OWL combinado:\nex:temaRDF rdfs:label …",fillcolor="#EAF8EF",color="#32734D"];
+  t -> inf [style=dashed,label="identidad + etiqueta",color="#32734D",fontcolor="#32734D"];
+  l -> inf [style=dashed,color="#32734D"];
+}

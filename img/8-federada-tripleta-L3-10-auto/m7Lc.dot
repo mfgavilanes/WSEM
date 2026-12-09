@@ -1,0 +1,9 @@
+digraph G {
+  graph [rankdir=TB,bgcolor="transparent",pad="0.22",fontname="Arial"];
+  node [shape=box,style="rounded,filled",color="#36536B",fillcolor="#F3F7FA",fontname="Arial",fontsize=15,margin="0.14,0.08"];
+  edge [color="#436175",fontname="Arial",fontsize=13,penwidth=1.4];
+  sem [label="ex:seminarioRDF"]; topic [label="ex:temaRDF"]; q [label="wd:Q54872",fillcolor="#EAF4FF"]; endpoint [label="endpoint Wikidata",fillcolor="#EAF4FF"]; act [label="actividad/recuperacion-1",fillcolor="#EAF8EF",color="#32734D"];
+  sem -> topic [label="ex:trataTema"]; topic -> q [label="owl:sameAs"];
+  q -> endpoint [label="dcterms:source",color="#32734D",fontcolor="#32734D"];
+  act -> endpoint [label="prov:used",color="#32734D",fontcolor="#32734D"];
+}

@@ -1,0 +1,9 @@
+flowchart TB
+  subgraph D["Grafo por defecto"]
+    T["ex:temaRDF"] -->|owl:sameAs| Q1["wd:Q54872"]
+  end
+  subgraph G["ex:grafo/wikidata"]
+    Q2["wd:Q54872"] -->|rdfs:label| L["Resource Description Framework@es"]
+  end
+  T -. "modelo OWL combinado" .-> R["etiqueta consultable mediante ex:temaRDF"]
+  L -.-> R

@@ -1,0 +1,9 @@
+digraph G {
+  graph [rankdir=LR,bgcolor="transparent",pad="0.22",nodesep="0.5",fontname="Arial"];
+  node [shape=box,style="rounded,filled",color="#36536B",fillcolor="#F3F7FA",fontname="Arial",fontsize=15,margin="0.14,0.08"];
+  edge [color="#436175",fontname="Arial",fontsize=13,penwidth=1.4];
+  s [label="ex:seminarioLocal"]; t [label="ex:temaLocal",fillcolor="#FFF4F2",color="#B84536"]; q [label="wd:Q54872",fillcolor="#EAF4FF"]; c [label="ex:SeminarioEnlazado",fillcolor="#EAF8EF",color="#32734D"];
+  s -> t [label="ex:trataTema"];
+  t -> q [label="owl:sameAs\n(erróneo)",color="#B84536",fontcolor="#B84536"];
+  s -> c [label="rdf:type inferida",style=dashed,color="#32734D",fontcolor="#32734D"];
+}

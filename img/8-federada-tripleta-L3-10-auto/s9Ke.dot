@@ -1,0 +1,8 @@
+digraph G {
+  graph [rankdir=LR,bgcolor="transparent",pad="0.22",nodesep="0.6",fontname="Arial"];
+  node [shape=box,style="rounded,filled",color="#36536B",fillcolor="#F3F7FA",fontname="Arial",fontsize=16,margin="0.14,0.08"];
+  edge [color="#436175",fontname="Arial",fontsize=13,penwidth=1.4];
+  t [label="ex:temaRDF"]; q [label="wd:Q54872",fillcolor="#EAF4FF"]; service [label="Patrón federado\n?tema owl:sameAs ?entidad",fillcolor="#FFFBEA"];
+  t -> q [label="schema:about\n(predicado cambiado)",color="#B84536",fontcolor="#B84536"];
+  service -> q [label="no encuentra enlace",style=dashed,color="#B84536",fontcolor="#B84536"];
+}

@@ -1,0 +1,9 @@
+digraph G {
+  graph [rankdir=LR,bgcolor="transparent",pad="0.22",nodesep="0.55",fontname="Arial"];
+  node [shape=box,style="rounded,filled",color="#36536B",fillcolor="#F3F7FA",fontname="Arial",fontsize=16,margin="0.14,0.08"];
+  edge [color="#436175",fontname="Arial",fontsize=13,penwidth=1.4];
+  t [label="ex:temaRDF"]; q [label="wd:Q54872",fillcolor="#EAF4FF"]; service [label="SERVICE SILENT\nWikidata no responde",fillcolor="#FFF4F2",color="#B84536"]; result [label="Solución:\n?entidad = wd:Q54872\n?etiqueta sin enlazar",fillcolor="#FFFBEA"];
+  t -> q [label="owl:sameAs"];
+  q -> service [label="?entidad"];
+  service -> result [label="sin error, sin etiqueta",style=dashed,color="#B84536",fontcolor="#B84536"];
+}

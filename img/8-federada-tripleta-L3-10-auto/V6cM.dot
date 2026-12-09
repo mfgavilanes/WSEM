@@ -1,0 +1,10 @@
+digraph G {
+  graph [rankdir=LR,bgcolor="transparent",pad="0.22",nodesep="0.5",fontname="Arial"];
+  node [shape=box,style="rounded,filled",color="#36536B",fillcolor="#F3F7FA",fontname="Arial",fontsize=14,margin="0.13,0.08"];
+  edge [color="#436175",fontname="Arial",fontsize=12,penwidth=1.3];
+  local [label="Dato explícito\nex:temaRDF owl:sameAs wd:Q54872",fillcolor="#F7FAFC"];
+  snap [label="Dato materializado\nwd:Q54872 rdfs:label …",fillcolor="#FFFBEA",color="#A07019"];
+  owl [label="Consecuencia OWL\nseminarioRDF a SeminarioEnlazado",fillcolor="#EAF8EF",color="#32734D"];
+  local -> snap [label="consulta / copia externa"];
+  local -> owl [label="definición OWL"];
+}

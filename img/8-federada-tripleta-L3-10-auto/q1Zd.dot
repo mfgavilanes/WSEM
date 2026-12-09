@@ -1,0 +1,10 @@
+digraph G {
+  graph [rankdir=LR,bgcolor="transparent",pad="0.22",nodesep="0.55",fontname="Arial"];
+  node [shape=box,style="rounded,filled",color="#36536B",fillcolor="#F3F7FA",fontname="Arial",fontsize=15,margin="0.14,0.08"];
+  edge [color="#436175",fontname="Arial",fontsize=13,penwidth=1.4];
+  inf [label="InfModel\ncatálogo + esquema",fillcolor="#F7FAFC"];
+  snap [label="Model separado\nsnapshot Wikidata",fillcolor="#F4FBF6",color="#6F9D7E"];
+  combined [label="Modelo común\nbase + esquema + snapshot",fillcolor="#EAF8EF",color="#32734D"];
+  inf -> combined [label="reconstruir / añadir"];
+  snap -> combined [label="incorporar"];
+}
