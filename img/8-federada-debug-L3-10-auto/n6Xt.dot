@@ -1,0 +1,7 @@
+digraph G {
+  graph [rankdir=LR, bgcolor="transparent", pad="0.25", nodesep="0.65", ranksep="0.9", fontname="Arial", fontsize=18];
+  node [shape=box, style="rounded,filled", color="#36536B", fillcolor="#F3F7FA", fontname="Arial", fontsize=16, margin="0.18,0.10"];
+  edge [color="#36536B", fontname="Arial", fontsize=14, arrowsize=0.75];
+  subgraph cluster_default { label="Grafo por defecto"; color="#8CA4B8"; fillcolor="#F7FAFC"; fontcolor="#2C3E50"; style="rounded,filled"; theme [label="ex:temaRDF"]; wd0 [label="wd:Q54872", fillcolor="#EAF4FF"]; theme -> wd0 [label="owl:sameAs"]; }
+  subgraph cluster_named { label="ex:grafo/wikidata"; color="#6F9D83"; fillcolor="#F4FBF6"; fontcolor="#2C3E50"; style="rounded,filled"; wd1 [label="wd:Q54872", fillcolor="#EAF4FF"]; label [label="\"RDF\"@es", shape=ellipse, fillcolor="#FFFBEA"]; wd1 -> label [label="rdfs:label"]; }
+}

@@ -1,0 +1,8 @@
+digraph G {
+  graph [rankdir=LR, bgcolor="transparent", pad="0.25", nodesep="0.65", ranksep="0.9", fontname="Arial", fontsize=18];
+  node [shape=box, style="rounded,filled", color="#36536B", fillcolor="#F3F7FA", fontname="Arial", fontsize=17, margin="0.18,0.10"];
+  edge [color="#B54A4A", fontname="Arial", fontsize=15, arrowsize=0.8];
+  seminar [label="ex:seminarioRDF"];
+  theme [label="ex:temaRDF"];
+  seminar -> theme [label="owl:sameAs\n(error)"];
+}

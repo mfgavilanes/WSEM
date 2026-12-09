@@ -1,0 +1,8 @@
+flowchart LR
+  subgraph DEFAULT["Grafo por defecto"]
+    T["ex:temaRDF"] -->|"owl:sameAs"| W0["wd:Q54872"]
+  end
+  subgraph SNAP["ex:grafo/wikidata"]
+    W1["wd:Q54872"] -->|"rdfs:label"| L(("RDF @es"))
+    W1 -->|"dcterms:source"| E["query.wikidata.org"]
+  end

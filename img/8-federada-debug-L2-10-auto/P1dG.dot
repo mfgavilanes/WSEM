@@ -1,0 +1,6 @@
+digraph G {
+  graph [rankdir=LR, bgcolor="transparent", pad="0.25", nodesep="0.65", ranksep="0.9", fontname="Arial", fontsize=18];
+  node [shape=box, style="rounded,filled", color="#36536B", fillcolor="#F3F7FA", fontname="Arial", fontsize=16, margin="0.18,0.10"];
+  edge [color="#36536B", fontname="Arial", fontsize=14, arrowsize=0.75];
+  subgraph cluster_memory { label="Dataset transaccional en memoria"; color="#B57F3A"; fillcolor="#FFF9F0"; fontcolor="#2C3E50"; style="rounded,filled"; wd [label="wd:Q54872", fillcolor="#EAF4FF"]; label [label="\"RDF\"@es", shape=ellipse, fillcolor="#FFFBEA"]; endpoint [label="query.wikidata.org", fillcolor="#EAF4FF"]; wd -> label [label="rdfs:label"]; wd -> endpoint [label="dcterms:source"]; }
+}

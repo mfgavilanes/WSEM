@@ -1,0 +1,10 @@
+digraph G {
+  graph [rankdir=LR, bgcolor="transparent", pad="0.25", nodesep="0.65", ranksep="0.9", fontname="Arial", fontsize=18];
+  node [shape=box, style="rounded,filled", color="#36536B", fillcolor="#F3F7FA", fontname="Arial", fontsize=16, margin="0.18,0.10"];
+  edge [color="#36536B", fontname="Arial", fontsize=14, arrowsize=0.75];
+  seminar [label="ex:seminarioRDF"]; theme [label="ex:temaRDF"]; wd [label="wd:Q54872", fillcolor="#EAF4FF"]; property [label="ex:trataTema", fillcolor="#FFF7E6"]; semclass [label="ex:Seminario", fillcolor="#FFF7E6"]; themeclass [label="ex:Tema", fillcolor="#FFF7E6"];
+  seminar -> theme [label="ex:trataTema"];
+  theme -> wd [label="ex:trataTema\n(error)"];
+  property -> semclass [label="rdfs:domain"];
+  property -> themeclass [label="rdfs:range"];
+}

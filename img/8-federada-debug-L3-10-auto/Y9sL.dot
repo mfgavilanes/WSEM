@@ -1,0 +1,10 @@
+digraph G {
+  graph [rankdir=LR, bgcolor="transparent", pad="0.25", nodesep="0.65", ranksep="0.9", fontname="Arial", fontsize=18];
+  node [shape=box, style="rounded,filled", color="#36536B", fillcolor="#F3F7FA", fontname="Arial", fontsize=15, margin="0.18,0.10"];
+  edge [color="#36536B", fontname="Arial", fontsize=13, arrowsize=0.75];
+  wd [label="wd:Q54872", fillcolor="#EAF4FF"]; label [label="\"RDF\"@es", shape=ellipse, fillcolor="#FFFBEA"]; source [label="query.wikidata.org", fillcolor="#EAF4FF"]; activity [label="ex:actividad/recuperacion-1", fillcolor="#F4FBF6"]; actclass [label="prov:Activity", fillcolor="#FFF7E6"];
+  wd -> label [label="rdfs:label"];
+  wd -> source [label="dcterms:source"];
+  activity -> actclass [label="rdf:type"];
+  activity -> source [label="prov:used"];
+}

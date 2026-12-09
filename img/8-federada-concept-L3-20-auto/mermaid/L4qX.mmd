@@ -1,0 +1,5 @@
+flowchart LR
+  SR["ex:seminarioRDF"] -->|"ex:trataTema"| TR["ex:temaRDF"] -->|"owl:sameAs"| QR["wd:Q54872"]
+  SS["ex:seminarioSPARQL"] -->|"ex:trataTema"| TS["ex:temaSPARQL"] -->|"owl:sameAs"| QS["wd:Q54871"]
+  SD["ex:seminarioDatos"] -->|"ex:trataTema"| TD["ex:temaLinkedData"] -->|"owl:sameAs"| QD["wd:Q515701"]
+  SL["ex:seminarioLocal"] -->|"ex:trataTema"| TL["ex:temaLocal"]

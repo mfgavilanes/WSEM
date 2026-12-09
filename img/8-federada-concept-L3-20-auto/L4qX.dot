@@ -1,0 +1,10 @@
+digraph G {
+  graph [rankdir=LR, bgcolor="transparent", pad="0.25", nodesep="0.55", ranksep="0.85", fontname="Arial", fontsize=18];
+  node [shape=box, style="rounded,filled", color="#36536B", fillcolor="#F3F7FA", fontname="Arial", fontsize=16, margin="0.18,0.10"];
+  edge [color="#36536B", fontname="Arial", fontsize=14, arrowsize=0.75];
+  rdf [label="ex:seminarioRDF"]; sparql [label="ex:seminarioSPARQL"]; data [label="ex:seminarioDatos"]; local [label="ex:seminarioLocal"];
+  trdf [label="ex:temaRDF"]; tsparql [label="ex:temaSPARQL"]; tdata [label="ex:temaLinkedData"]; tlocal [label="ex:temaLocal"];
+  q1 [label="wd:Q54872", fillcolor="#EAF4FF"]; q2 [label="wd:Q54871", fillcolor="#EAF4FF"]; q3 [label="wd:Q515701", fillcolor="#EAF4FF"];
+  rdf -> trdf [label="ex:trataTema"]; sparql -> tsparql [label="ex:trataTema"]; data -> tdata [label="ex:trataTema"]; local -> tlocal [label="ex:trataTema"];
+  trdf -> q1 [label="owl:sameAs"]; tsparql -> q2 [label="owl:sameAs"]; tdata -> q3 [label="owl:sameAs"];
+}

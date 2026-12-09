@@ -1,0 +1,7 @@
+digraph G {
+  graph [rankdir=LR, bgcolor="transparent", pad="0.25", nodesep="0.65", ranksep="0.9", fontname="Arial", fontsize=18];
+  node [shape=box, style="rounded,filled", color="#36536B", fillcolor="#F3F7FA", fontname="Arial", fontsize=16, margin="0.18,0.10"];
+  edge [color="#36536B", fontname="Arial", fontsize=14, arrowsize=0.75];
+  subgraph cluster_live { label="Respuesta en vivo"; color="#4E87B1"; fillcolor="#F2F8FD"; fontcolor="#2C3E50"; style="rounded,filled"; wd1 [label="wd:Q54872", fillcolor="#EAF4FF"]; label1 [label="\"RDF actual\"@es", shape=ellipse, fillcolor="#FFFBEA"]; wd1 -> label1 [label="rdfs:label"]; }
+  subgraph cluster_snapshot { label="Snapshot antiguo"; color="#B57F3A"; fillcolor="#FFF9F0"; fontcolor="#2C3E50"; style="rounded,filled"; wd2 [label="wd:Q54872", fillcolor="#EAF4FF"]; label2 [label="\"RDF anterior\"@es", shape=ellipse, fillcolor="#FFFBEA"]; wd2 -> label2 [label="rdfs:label"]; }
+}
